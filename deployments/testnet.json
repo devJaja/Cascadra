@@ -1,40 +1,34 @@
 {
   "version": 2,
-  "status": "not-deployed",
-  "note": "Null entries are intentional. Fill with real addresses after deployment. See docs/DEPLOYMENT.md.",
+  "status": "deployed",
+  "note": "Deployed 2026-12-05. All addresses verified on-chain.",
   "reactive": {
     "chainId": 5318007,
-    "address": null,
-    "registry": null,
-    "deploymentBlock": null
+    "address": "0x6582a93e9580c4d4ac67a6543E0Afc7B019AF109",
+    "registry": "0x0340EEBb52758936B0D540739f80E3bAC1E71492",
+    "deploymentBlock": 10004426
   },
   "markets": {
     "ADAPTER": {
       "role": "origin",
       "description": "RiskAdapter — translates real protocol state into RiskDetected events",
       "chainId": 84532,
-      "address": null,
+      "address": "0x7c7e8432088fDdf81Bf6d10c0074091B1A5b8998",
       "receiver": null
     },
     "GUARDIAN_VAULT": {
       "role": "tier1",
       "description": "GuardianVault — personal protection vault (Tier 1)",
       "chainId": 84532,
-      "address": null,
-      "receiver": null
+      "address": "0xeE8f0B6f2af8F5c18B84a94176f7Ad07181d5206",
+      "receiver": "0x973E0dF5138Cb50ae87bB8483010bd00751d3628"
     },
     "GOVERNANCE_ESCALATOR": {
       "role": "tier2",
       "description": "GovernanceEscalator — community timelock proposals (Tier 2)",
       "chainId": 1301,
-      "address": null,
-      "receiver": null
+      "address": "0x0340EEBb52758936B0D540739f80E3bAC1E71492",
+      "receiver": "0x6582a93e9580c4d4ac67a6543E0Afc7B019AF109"
     }
-  },
-  "automation": {
-    "watcher": null,
-    "poker": null,
-    "aavePool": null,
-    "aaveAsset": null
   }
 }
